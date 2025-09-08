@@ -1,0 +1,37 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_selected_event" id="cX?KLe:VliHmX#p`Fb7." x="-319" y="2"><field name="NAME">Button.A</field><comment pinned="false" h="80" w="160">wenn der knopf "A" gedrückt wird dann wird das bild angezeigt,was darstellen soll das der bildschirm angemacht wurde</comment><data>{"commentRefs":[],"fieldData":{"~commentOffsetX":"16","~commentOffsetY":"16"}}</data><value name="eventType"><shadow type="control_button_event_click" id="(ONIcOp?5`?9iV#(/|v~"></shadow></value><statement name="HANDLER"><block type="device_show_leds" id="rN5[3Nx15F`26cXq?Y5o"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        # # # # #
+        `</field></block></statement></block><block type="device_gesture_event" id="6N0v`NR5vAFR~-i5?8At" x="0" y="0"><field name="NAME">Gesture.LogoUp</field><comment pinned="false" h="80" w="160">normalzustand jedes handys und tablets</comment><data>{"commentRefs":[],"fieldData":{"~commentOffsetX":"16","~commentOffsetY":"16"}}</data><statement name="HANDLER"><block type="device_show_leds" id="af|nAIo4XHRy7=(RZ.i."><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        # # # # #
+        `</field></block></statement></block><block type="device_button_selected_event" id="^nx9{1z]eu^[Zj$M%]Ke" x="283" y="-6"><field name="NAME">Button.A</field><comment pinned="false" h="80" w="160">wenn knopf"A" länger geklickt wird dann wird die helligkeit runtergestellt</comment><data>{"commentRefs":[],"fieldData":{"~commentOffsetX":"16","~commentOffsetY":"16"}}</data><value name="eventType"><shadow type="control_button_event_click" id="qq!VWojs7f^TPj?%qHpV" disabled-reasons="MANUALLY_DISABLED"></shadow><block type="control_button_event_value" id="p_Pq+p:e(HhsSH17VBLJ"><field name="id">ButtonEvent.LongClick</field></block></value><statement name="HANDLER"><block type="device_set_brightness" id="6Q3f.D9I~=W,J|%]vi=)"><value name="value"><shadow type="math_number_minmax" id="qvF3KOQ4q_g-f1?,TEn1"><mutation min="0" max="255" label="Value" precision="0"></mutation><field name="SLIDER">39</field></shadow></value></block></statement></block><block type="device_button_selected_event" id="#9ffi:zenK`j=JbHp3;P" x="285" y="134"><field name="NAME">Button.B</field><comment pinned="false" h="80" w="160">wenn knopf "B" länger gedrückt wird,dann wird die helligkeit hochgestelt</comment><data>{"commentRefs":[],"fieldData":{"~commentOffsetX":"16","~commentOffsetY":"16"}}</data><value name="eventType"><shadow type="control_button_event_click" id="A`(5yGuJ5@RE6O3[=aML"></shadow><block type="control_button_event_value" id="6T0s:A340lA*gY,BxxqO"><field name="id">ButtonEvent.LongClick</field></block></value><statement name="HANDLER"><block type="device_set_brightness" id="d,lUW^A!jbu]TMQ=syR*"><value name="value"><shadow type="math_number_minmax" id="L]l0DA0tln5lO16p(3b%"><mutation min="0" max="255" label="Value" precision="0"></mutation><field name="SLIDER">255</field></shadow></value></block></statement></block><block type="device_button_selected_event" id="qn3VMj!XFQ{|:CMqn04$" x="-322" y="310"><field name="NAME">Button.B</field><comment pinned="false" h="80" w="160">wenn knopf "B" gedrückt wird dann wird das bild auf der leuchtfläche gelöscht,was darstellen soll das der bildschirm deaktiviert wurde.</comment><data>{"commentRefs":[],"fieldData":{"~commentOffsetX":"16","~commentOffsetY":"16"}}</data><value name="eventType"><shadow type="control_button_event_click" id="|M8jk]]Y=i#nf!4`vF^F"></shadow></value><statement name="HANDLER"><block type="device_clear_display" id="+7#4Ci%]$zDizW4l4iQ%"></block></statement></block><block type="device_gesture_event" id="S:RI,;$5Q4[fx6n}y/[s" x="1" y="304"><field name="NAME">Gesture.TiltRight</field><comment pinned="false" h="80" w="160">wenn der bildschirm nach rechts gedreht wird wird das bild mit gedreht,was darstellt wie der bildschirm sich dreht wenn man das tablet nach rechts dreht</comment><data>{"commentRefs":[],"fieldData":{"~commentOffsetX":"16","~commentOffsetY":"16"}}</data><statement name="HANDLER"><block type="device_show_leds" id="+0$3l;p*Rxv%Z}Po`[]5"><field name="LEDS">`
+        . . . . # 
+        . . . . # 
+        . . . # # 
+        . . . . # 
+        . . . . #
+        `</field></block></statement></block><block type="device_gesture_event" id=":O,ix?lLU37xSNXw?=V5" x="-324" y="440"><field name="NAME">Gesture.Shake</field><comment pinned="false" h="80" w="160">wenn geschüttelt wird,dann wird das bild wieder angezeigt,was darstellen soll das der bildschirm durch eine bewegung aktiviert wurde</comment><data>{"commentRefs":[],"fieldData":{"~commentOffsetX":"16","~commentOffsetY":"16"}}</data><statement name="HANDLER"><block type="device_show_leds" id="C,#jvn}9W#F@Uh90GK}t"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        # # # # #
+        `</field></block></statement></block><block type="device_gesture_event" id="=z-?sYO!!vI2~6`x;qGE" x="-4" y="607"><field name="NAME">Gesture.TiltLeft</field><comment pinned="false" h="80" w="160">genauso wie wenn man den bildschirm nach rechts dreht,wird der bildschirm wenn man ihn nach links dreht mitgedreht</comment><data>{"commentRefs":[],"fieldData":{"~commentOffsetX":"16","~commentOffsetY":"16"}}</data><statement name="HANDLER"><block type="device_show_leds" id="?jPHiL;7c2;$P3Hoy-!G"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # # . . . 
+        # . . . . 
+        # . . . .
+        `</field></block></statement></block><block type="device_gesture_event" id="5BK1i2PsbOY6ISW#lO:#" x="-7" y="906"><field name="NAME">Gesture.LogoDown</field><comment pinned="false" h="80" w="160">wenn der bildschirm um 180 grad gedreht wird also sogesehen auf dem kopf steht,dreht dieser sich so das er wieder von uns aus normal steht</comment><data>{"commentRefs":[],"fieldData":{"~commentOffsetX":"16","~commentOffsetY":"16"}}</data><statement name="HANDLER"><block type="device_show_leds" id="OL9*IKB1#.(-JI85FNao"><field name="LEDS">`
+        # # # # # 
+        . . # . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field></block></statement></block></xml>
